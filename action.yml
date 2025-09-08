@@ -20,7 +20,7 @@ runs:
         path: reso_install/
         key: reso_install_${{ env.REMOTE_RESO_VERSION }}
     - name: setup .NET
-      uses: actions/setup-dotnet@v3
+      uses: actions/setup-dotnet@v5
       with:
         dotnet-version: '6.0.x'
     - name: install p7zip
