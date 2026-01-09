@@ -15,7 +15,7 @@ runs:
       shell: bash
     - name: setup Reso install cache
       id: cache
-      uses: actions/cache@v3
+      uses: actions/cache@v5
       with:
         path: reso_install/
         key: reso_install_${{ env.REMOTE_RESO_VERSION }}
